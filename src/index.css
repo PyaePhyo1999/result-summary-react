@@ -1,0 +1,46 @@
+@font-face{
+  font-family: "Hanken Grotesk";
+   src: url("./assets/fonts/HankenGrotesk-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+:root {
+  /* font family */
+  --font-main: "Hanken Grotesk" , sans-serif;
+  
+  
+  /* color  */
+  /* background */
+  --pale-blue:hsl(221, 100%, 96%);
+  --white: hsl(0, 0%, 100%);
+  /* result */
+  --light-top-blue: hsl(252, 78%, 54%);
+  --light-bottom-blue : hsl(252, 78%, 48%);
+  --light-circle-blue: hsla(228, 85%, 41%, 0.727);
+  --light-lavender: hsl(241, 100%, 89%);
+  --dark-gray-blue: hsl(224, 30%, 27%);
+
+  /* summary */
+--reaction-red: hsl(0, 100%, 67%);
+--memory-yellow: hsl(39, 100%, 56%);
+--verbal-green: hsl(166, 100%, 37%);
+--visual-blue: hsl(234, 85%, 45%);
+
+--reaction-bg: hsla(0, 100%, 67%, 0.1);
+--memory-bg: hsla(39, 100%, 56%, 0.1);
+--verbal-bg: hsla(166, 100%, 37%, 0.1);
+--visual-bg: hsla(234, 85%, 45%, 0.1);
+
+
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body{
+  font-family: var(--font-main);
+}
